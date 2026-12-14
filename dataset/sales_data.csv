@@ -1,0 +1,17 @@
+
+Order_ID,Order_Date,Product,Category,Region,Quantity,Unit_Price,Unit_Cost,Customer,Payment_Mode
+ORD001,2025-01-05,Laptop,Electronics,South,2,55000,42000,Rahul,UPI
+ORD002,2025-01-08,Mobile,Electronics,North,3,20000,14000,Priya,Credit Card
+ORD003,2025-01-12,Headphones,Electronics,East,5,2500,1200,Arjun,Cash
+ORD004,2025-02-03,Chair,Furniture,West,2,5000,3200,Sneha,UPI
+ORD005,2025-02-10,Table,Furniture,South,1,8000,5500,Kiran,Debit Card
+ORD006,2025-02-15,Keyboard,Accessories,North,4,1500,700,Ananya,UPI
+ORD007,2025-03-02,Mouse,Accessories,East,6,800,350,Ravi,Cash
+ORD008,2025-03-09,Notebook,Stationery,West,10,100,45,Meena,UPI
+ORD009,2025-03-15,Bag,Accessories,South,3,1800,900,Rahul,Credit Card
+ORD010,2025-04-05,Laptop,Electronics,North,1,55000,42000,Priya,UPI
+ORD011,2025-04-12,Mobile,Electronics,West,2,20000,14000,Arjun,Debit Card
+ORD012,2025-04-20,Pen,Stationery,East,20,20,8,Sneha,Cash
+ORD013,2025-05-04,Chair,Furniture,South,3,5000,3200,Kiran,UPI
+ORD014,2025-05-11,Headphones,Electronics,North,4,2500,1200,Ananya,Credit Card
+ORD015,2025-05-19,Table,Furniture,East,2,8000,5500,Ravi,UPI
