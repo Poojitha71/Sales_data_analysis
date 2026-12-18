@@ -143,3 +143,57 @@ print(payment_analysis["Total_Orders"].idxmax())
 print("\nHighest Revenue Payment Mode:")
 print(payment_analysis["Total_Revenue"].idxmax())
 
+
+# ----------------------------------
+# 1. Category-wise Sales Analysis
+# ----------------------------------
+
+category_analysis = df.groupby("Category").agg(
+    Total_Orders=("Order_ID", "count"),
+    Total_Quantity=("Quantity", "sum"),
+    Total_Revenue=("Revenue", "sum"),
+    Total_Profit=("Profit", "sum")
+)
+
+category_analysis = category_analysis.sort_values(
+    by="Total_Revenue",
+    ascending=False
+)
+print("\nCategory-wise Sales Analysis:")
+print(category_analysis)
+
+
+# ----------------------------------
+# 2. Customer-wise Sales Analysis
+# ----------------------------------
+
+customer_analysis = df.groupby("Customer").agg(
+    Total_Orders=("Order_ID", "count"),
+    Total_Revenue=("Revenue", "sum"),
+    Total_Profit=("Profit", "sum")
+)
+
+customer_analysis = customer_analysis.sort_values(
+    by="Total_Revenue",
+    ascending=False
+)
+
+print("\nCustomer-wise Sales Analysis:")
+print(customer_analysis)
+
+
+# ----------------------------------
+# 3. Business Performance Metrics
+# ----------------------------------
+
+profit_margin = (total_profit / total_revenue) * 100
+
+average_order_value = total_revenue / df["Order_ID"].nunique()
+
+unique_customers = df["Customer"].nunique()
+
+print("\nBusiness Performance Metrics:")
+print("Profit Margin:", round(profit_margin, 2), "%")
+print("Average Order Value:", round(average_order_value, 2))
+print("Unique Customers:", unique_customers)
+
